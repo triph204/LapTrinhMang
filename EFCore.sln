@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyProject.Domain", "MyProject.Domain\MyProject.Domain.csproj", "{24275197-B1E6-4C11-B9F9-E30A316AAD01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyProject.Application", "MyProject.Application\MyProject.Application.csproj", "{ABD71861-9DED-48D6-BE56-DEF1BD56613E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyProject.Infrastructure", "MyProject.Infrastructure\MyProject.Infrastructure.csproj", "{1A734176-285A-4B82-9AA3-1CCC37DA6DA0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyProject.Helper", "MyProject.Helper\MyProject.Helper.csproj", "{DBBFD9AC-D9C9-4256-896B-894ECA747727}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientUI", "UI\ClientUI.csproj", "{ADC66829-5FC9-44DE-8F21-96BB6D883731}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdminUI", "AdminUI\AdminUI.csproj", "{77799526-843D-4A1F-A004-8E863078FCF6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpSocketServer", "TcpSocketServer\TcpSocketServer.csproj", "{1B453E1A-A45F-4966-A2C9-8242AE029951}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{24275197-B1E6-4C11-B9F9-E30A316AAD01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24275197-B1E6-4C11-B9F9-E30A316AAD01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24275197-B1E6-4C11-B9F9-E30A316AAD01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24275197-B1E6-4C11-B9F9-E30A316AAD01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABD71861-9DED-48D6-BE56-DEF1BD56613E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABD71861-9DED-48D6-BE56-DEF1BD56613E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABD71861-9DED-48D6-BE56-DEF1BD56613E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABD71861-9DED-48D6-BE56-DEF1BD56613E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A734176-285A-4B82-9AA3-1CCC37DA6DA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A734176-285A-4B82-9AA3-1CCC37DA6DA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A734176-285A-4B82-9AA3-1CCC37DA6DA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A734176-285A-4B82-9AA3-1CCC37DA6DA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBBFD9AC-D9C9-4256-896B-894ECA747727}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBBFD9AC-D9C9-4256-896B-894ECA747727}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBBFD9AC-D9C9-4256-896B-894ECA747727}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBBFD9AC-D9C9-4256-896B-894ECA747727}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADC66829-5FC9-44DE-8F21-96BB6D883731}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADC66829-5FC9-44DE-8F21-96BB6D883731}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADC66829-5FC9-44DE-8F21-96BB6D883731}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADC66829-5FC9-44DE-8F21-96BB6D883731}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77799526-843D-4A1F-A004-8E863078FCF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77799526-843D-4A1F-A004-8E863078FCF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77799526-843D-4A1F-A004-8E863078FCF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77799526-843D-4A1F-A004-8E863078FCF6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B453E1A-A45F-4966-A2C9-8242AE029951}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B453E1A-A45F-4966-A2C9-8242AE029951}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B453E1A-A45F-4966-A2C9-8242AE029951}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B453E1A-A45F-4966-A2C9-8242AE029951}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5430A604-3296-4759-91D3-FA3ED208EE93}
+	EndGlobalSection
+EndGlobal
